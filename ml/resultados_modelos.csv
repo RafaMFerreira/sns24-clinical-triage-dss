@@ -1,0 +1,7 @@
+﻿criterio,profundidade,accuracy,f1_macro,n_folhas,profundidade_real
+gini,12,0.825,0.7718,45,12
+entropy,12,0.7925,0.7571,32,12
+gini,8,0.745,0.6692,18,8
+entropy,8,0.7025,0.6291,15,8
+gini,5,0.61,0.455,9,5
+entropy,5,0.59,0.3983,9,5

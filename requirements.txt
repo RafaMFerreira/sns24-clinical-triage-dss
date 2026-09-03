@@ -1,0 +1,16 @@
+# Interface / Sistema Integrado
+streamlit
+
+# Projeto 2 — LLM + RAG (LangChain + Ollama + ChromaDB)
+langchain
+langchain-community
+langchain-chroma
+langchain-ollama
+chromadb
+ollama
+
+# Projeto 1 (Tarefa B) — geração de dados e árvores de decisão
+pandas
+numpy
+scikit-learn
+matplotlib

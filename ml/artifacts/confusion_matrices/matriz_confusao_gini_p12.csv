@@ -1,0 +1,5 @@
+﻿,previsto_autocuidado,previsto_consulta_medica,previsto_emergencia_112,previsto_urgencia_hospitalar
+real_autocuidado,220,0,0,0
+real_consulta_medica,23,72,0,3
+real_emergencia_112,1,2,18,0
+real_urgencia_hospitalar,34,7,0,20

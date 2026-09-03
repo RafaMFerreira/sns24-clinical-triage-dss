@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Base vetorial gerada pelo ChromaDB (recriada automaticamente)
+P2_LLM/chroma_sns24/
+
+# Streamlit
+.streamlit/
+
+# SO
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

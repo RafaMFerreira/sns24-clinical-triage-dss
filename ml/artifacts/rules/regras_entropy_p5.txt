@@ -1,0 +1,25 @@
+|--- Como está a respiração? <= 0.50
+|   |--- class: 2
+|--- Como está a respiração? >  0.50
+|   |--- Está com tanta falta de ar que não consegue falar frases completas? <= 0.50
+|   |   |--- Há uma hemorragia forte que não pára? <= 0.50
+|   |   |   |--- Os lábios ou a pele estão azulados/arroxeados? <= 0.50
+|   |   |   |   |--- Teve convulsões? <= 0.50
+|   |   |   |   |   |--- class: 0
+|   |   |   |   |--- Teve convulsões? >  0.50
+|   |   |   |   |   |--- class: 2
+|   |   |   |--- Os lábios ou a pele estão azulados/arroxeados? >  0.50
+|   |   |   |   |--- Tem dores no corpo? <= 0.50
+|   |   |   |   |   |--- class: 2
+|   |   |   |   |--- Tem dores no corpo? >  0.50
+|   |   |   |   |   |--- class: 2
+|   |   |--- Há uma hemorragia forte que não pára? >  0.50
+|   |   |   |--- Idade <= 6.00
+|   |   |   |   |--- class: 2
+|   |   |   |--- Idade >  6.00
+|   |   |   |   |--- class: 2
+|   |--- Está com tanta falta de ar que não consegue falar frases completas? >  0.50
+|   |   |--- Alguma destas situações se aplica? <= 1.00
+|   |   |   |--- class: 2
+|   |   |--- Alguma destas situações se aplica? >  1.00
+|   |   |   |--- class: 2

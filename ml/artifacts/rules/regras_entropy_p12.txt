@@ -1,0 +1,79 @@
+|--- Como está a respiração? <= 0.50
+|   |--- class: 2
+|--- Como está a respiração? >  0.50
+|   |--- Está com tanta falta de ar que não consegue falar frases completas? <= 0.50
+|   |   |--- Há uma hemorragia forte que não pára? <= 0.50
+|   |   |   |--- Os lábios ou a pele estão azulados/arroxeados? <= 0.50
+|   |   |   |   |--- Teve convulsões? <= 0.50
+|   |   |   |   |   |--- Há pieira/chiadeira no peito? <= 0.50
+|   |   |   |   |   |   |--- Como descreveria a tosse? <= 1.50
+|   |   |   |   |   |   |   |--- A pessoa está inconsciente ou não responde? <= 0.50
+|   |   |   |   |   |   |   |   |--- Tem manchas na pele que não desaparecem ao carregar? <= 0.50
+|   |   |   |   |   |   |   |   |   |--- Há sinais de desidratação (boca muito seca, tonturas, urina muito reduzida)? <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- Houve queda, pancada ou outro trauma recente? <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |   |--- Houve queda, pancada ou outro trauma recente? >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |--- Há sinais de desidratação (boca muito seca, tonturas, urina muito reduzida)? >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- Alguma destas situações se aplica? <= 2.00
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 3
+|   |   |   |   |   |   |   |   |   |   |--- Alguma destas situações se aplica? >  2.00
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 3
+|   |   |   |   |   |   |   |   |--- Tem manchas na pele que não desaparecem ao carregar? >  0.50
+|   |   |   |   |   |   |   |   |   |--- Tem dores no corpo? <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |   |   |   |   |--- Tem dores no corpo? >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |   |   |--- A pessoa está inconsciente ou não responde? >  0.50
+|   |   |   |   |   |   |   |   |--- Como descreveria a tosse? <= 0.50
+|   |   |   |   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |   |   |   |--- Como descreveria a tosse? >  0.50
+|   |   |   |   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |   |--- Como descreveria a tosse? >  1.50
+|   |   |   |   |   |   |   |--- Tem manchas na pele que não desaparecem ao carregar? <= 0.50
+|   |   |   |   |   |   |   |   |--- Como está a respiração? <= 2.50
+|   |   |   |   |   |   |   |   |   |--- Como está a respiração? <= 1.50
+|   |   |   |   |   |   |   |   |   |   |--- Idade <= 30.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |   |--- Idade >  30.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |--- Como está a respiração? >  1.50
+|   |   |   |   |   |   |   |   |   |   |--- Tem dor ou ardor ao urinar? <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 3
+|   |   |   |   |   |   |   |   |   |   |--- Tem dor ou ardor ao urinar? >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 3
+|   |   |   |   |   |   |   |   |--- Como está a respiração? >  2.50
+|   |   |   |   |   |   |   |   |   |--- Há sinais de desidratação (boca muito seca, tonturas, urina muito reduzida)? <= 0.50
+|   |   |   |   |   |   |   |   |   |   |--- Há barulho forte ao respirar? <= 0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- truncated branch of depth 2
+|   |   |   |   |   |   |   |   |   |   |--- Há barulho forte ao respirar? >  0.50
+|   |   |   |   |   |   |   |   |   |   |   |--- class: 3
+|   |   |   |   |   |   |   |   |   |--- Há sinais de desidratação (boca muito seca, tonturas, urina muito reduzida)? >  0.50
+|   |   |   |   |   |   |   |   |   |   |--- class: 3
+|   |   |   |   |   |   |   |--- Tem manchas na pele que não desaparecem ao carregar? >  0.50
+|   |   |   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |--- Há pieira/chiadeira no peito? >  0.50
+|   |   |   |   |   |   |--- A pessoa está inconsciente ou não responde? <= 0.50
+|   |   |   |   |   |   |   |--- class: 3
+|   |   |   |   |   |   |--- A pessoa está inconsciente ou não responde? >  0.50
+|   |   |   |   |   |   |   |--- class: 2
+|   |   |   |   |--- Teve convulsões? >  0.50
+|   |   |   |   |   |--- Há quantos dias está com febre? <= 0.50
+|   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |--- Há quantos dias está com febre? >  0.50
+|   |   |   |   |   |   |--- class: 2
+|   |   |   |--- Os lábios ou a pele estão azulados/arroxeados? >  0.50
+|   |   |   |   |--- Tem vómitos? <= 0.50
+|   |   |   |   |   |--- class: 2
+|   |   |   |   |--- Tem vómitos? >  0.50
+|   |   |   |   |   |--- class: 2
+|   |   |--- Há uma hemorragia forte que não pára? >  0.50
+|   |   |   |--- Tem dor ou ardor ao urinar? <= 0.50
+|   |   |   |   |--- class: 2
+|   |   |   |--- Tem dor ou ardor ao urinar? >  0.50
+|   |   |   |   |--- class: 2
+|   |--- Está com tanta falta de ar que não consegue falar frases completas? >  0.50
+|   |   |--- No geral, sente apenas sintomas leves? <= 0.50
+|   |   |   |--- class: 2
+|   |   |--- No geral, sente apenas sintomas leves? >  0.50
+|   |   |   |--- class: 2

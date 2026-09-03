@@ -1,0 +1,43 @@
+|--- Como está a respiração? <= 0.50
+|   |--- class: 2
+|--- Como está a respiração? >  0.50
+|   |--- Está com tanta falta de ar que não consegue falar frases completas? <= 0.50
+|   |   |--- Há uma hemorragia forte que não pára? <= 0.50
+|   |   |   |--- Os lábios ou a pele estão azulados/arroxeados? <= 0.50
+|   |   |   |   |--- Teve convulsões? <= 0.50
+|   |   |   |   |   |--- Há pieira/chiadeira no peito? <= 0.50
+|   |   |   |   |   |   |--- Como descreveria a tosse? <= 1.50
+|   |   |   |   |   |   |   |--- A pessoa está inconsciente ou não responde? <= 0.50
+|   |   |   |   |   |   |   |   |--- class: 0
+|   |   |   |   |   |   |   |--- A pessoa está inconsciente ou não responde? >  0.50
+|   |   |   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |   |--- Como descreveria a tosse? >  1.50
+|   |   |   |   |   |   |   |--- Tem manchas na pele que não desaparecem ao carregar? <= 0.50
+|   |   |   |   |   |   |   |   |--- class: 1
+|   |   |   |   |   |   |   |--- Tem manchas na pele que não desaparecem ao carregar? >  0.50
+|   |   |   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |--- Há pieira/chiadeira no peito? >  0.50
+|   |   |   |   |   |   |--- Está muito confuso(a), desorientado(a) ou sonolento(a)? <= 0.50
+|   |   |   |   |   |   |   |--- class: 3
+|   |   |   |   |   |   |--- Está muito confuso(a), desorientado(a) ou sonolento(a)? >  0.50
+|   |   |   |   |   |   |   |--- class: 2
+|   |   |   |   |--- Teve convulsões? >  0.50
+|   |   |   |   |   |--- Perdeu ou alterou o paladar? <= 0.50
+|   |   |   |   |   |   |--- class: 2
+|   |   |   |   |   |--- Perdeu ou alterou o paladar? >  0.50
+|   |   |   |   |   |   |--- class: 2
+|   |   |   |--- Os lábios ou a pele estão azulados/arroxeados? >  0.50
+|   |   |   |   |--- Há quantos dias está com febre? <= 1.00
+|   |   |   |   |   |--- class: 2
+|   |   |   |   |--- Há quantos dias está com febre? >  1.00
+|   |   |   |   |   |--- class: 2
+|   |   |--- Há uma hemorragia forte que não pára? >  0.50
+|   |   |   |--- Idade <= 6.00
+|   |   |   |   |--- class: 2
+|   |   |   |--- Idade >  6.00
+|   |   |   |   |--- class: 2
+|   |--- Está com tanta falta de ar que não consegue falar frases completas? >  0.50
+|   |   |--- Tem manchas na pele que não desaparecem ao carregar? <= 0.50
+|   |   |   |--- class: 2
+|   |   |--- Tem manchas na pele que não desaparecem ao carregar? >  0.50
+|   |   |   |--- class: 2

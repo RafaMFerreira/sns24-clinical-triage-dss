@@ -1,0 +1,108 @@
+timestamp,pergunta,resposta
+2026-05-22T17:09:05.782246,"olá tudo bem?","Não identifico sintomas na sua mensagem. Por favor descreva o que sente."
+2026-05-22T17:09:10.458962,"lalalla","Não identifico sintomas na sua mensagem. Por favor descreva o que sente."
+2026-05-22T17:09:13.475612,"14r9orughvojreldkfc","Não identifico sintomas na sua mensagem. Por favor descreva o que sente."
+2026-05-22T17:09:50.283547,"tenho dores de cabeça, dores de barriga e sinto-me cansada","Sintomas explicitamente referidos: - barriga - cabeça - dor  Nível de urgência: URGENTE  Encaminhamento: Serviço de Urgência  Justificação: Os sintomas de dor e desconforto na barriga e cabeça podem indicar desidratação, considerando a falta de informação sobre a ingestão de líquidos. Portanto, é recomendado encaminhar o paciente para o serviço de urgência para avaliação e tratamento adequados.  Nota: A ausência de informações sobre a ingestão de líquidos e a presença de dor na barriga e cabeça não excluem a possibilidade de desidratação. O paciente deve ser monitorado cuidadosamente em um ambiente hospitalar."
+2026-05-22T17:12:40.959889,"tenho dores de cabeça, dores de barriga e sinto-me cansada","Sintomas explicitamente referidos: - cansaço - dor abdominal - dor de cabeça  Sinais de alarme explicitamente referidos: - Nenhum sinal de alarme explicitamente referido.  Nível de urgência: CONSULTA  Encaminhamento: Médico de família / SNS24 em 24-48h.  Justificação: A mensagem refere sintomas como cansaço, dor abdominal, dor de cabeça, mas não refere sinais de alarme como perda de consciência, falta de ar severa, sangue, rigidez da nuca, vómitos persistentes ou dor súbita e muito intensa. Assim, de acordo com a base de conhecimento, a situação deve ser orientada para consulta e vigilância.  Nota: - Simulação académica baseada em protocolos SNS24. - Não substitui avaliação médica profissional."
+2026-05-22T17:13:23.645133,"estou cansado e com dores musculares","Sintomas explicitamente referidos: - cansaço  Sinais de alarme explicitamente referidos: - Nenhum sinal de alarme explicitamente referido.  Nível de urgência: CONSULTA  Encaminhamento: Médico de família / SNS24 em 24-48h.  Justificação: A mensagem refere sintomas como cansaço, mas não refere sinais de alarme como perda de consciência, falta de ar severa, sangue, rigidez da nuca, vómitos persistentes ou dor súbita e muito intensa. Assim, de acordo com a base de conhecimento, a situação deve ser orientada para consulta e vigilância.  Nota: - Simulação académica baseada em protocolos SNS24. - Não substitui avaliação médica profissional."
+2026-05-22T17:13:29.420770,"tenho ansiedade e ando stressada","Sintomas explicitamente referidos: - ansiedade  Sinais de alarme explicitamente referidos: - Nenhum sinal de alarme explicitamente referido.  Nível de urgência: CONSULTA  Encaminhamento: Médico de família / SNS24 em 24-48h.  Justificação: A mensagem refere sintomas como ansiedade, mas não refere sinais de alarme como perda de consciência, falta de ar severa, sangue, rigidez da nuca, vómitos persistentes ou dor súbita e muito intensa. Assim, de acordo com a base de conhecimento, a situação deve ser orientada para consulta e vigilância.  Nota: - Simulação académica baseada em protocolos SNS24. - Não substitui avaliação médica profissional."
+2026-05-22T17:13:33.524628,"tenho tonturas quando me levanto rápido","Sintomas explicitamente referidos: - tonturas  Sinais de alarme explicitamente referidos: - Nenhum sinal de alarme explicitamente referido.  Nível de urgência: CONSULTA  Encaminhamento: Médico de família / SNS24 em 24-48h.  Justificação: A mensagem refere sintomas como tonturas, mas não refere sinais de alarme como perda de consciência, falta de ar severa, sangue, rigidez da nuca, vómitos persistentes ou dor súbita e muito intensa. Assim, de acordo com a base de conhecimento, a situação deve ser orientada para consulta e vigilância.  Nota: - Simulação académica baseada em protocolos SNS24. - Não substitui avaliação médica profissional."
+2026-05-22T17:13:37.933703,"tenho dor abdominal forte no lado direito","Sintomas explicitamente referidos: - dor abdominal  Sinais de alarme explicitamente referidos: - Nenhum sinal de alarme explicitamente referido.  Nível de urgência: CONSULTA  Encaminhamento: Médico de família / SNS24 em 24-48h.  Justificação: A mensagem refere sintomas como dor abdominal, mas não refere sinais de alarme como perda de consciência, falta de ar severa, sangue, rigidez da nuca, vómitos persistentes ou dor súbita e muito intensa. Assim, de acordo com a base de conhecimento, a situação deve ser orientada para consulta e vigilância.  Nota: - Simulação académica baseada em protocolos SNS24. - Não substitui avaliação médica profissional."
+2026-05-22T17:14:05.894915,"tenho falta de ar e febre alta","Sintomas explicitamente referidos: - falta de ar - febre  Nível de urgência: URGENTE  Encaminhamento: Auto-cuidado e vigilância  Justificação: Devido à falta de ar, o utilizador deve tomar medidas para se hidratar e descansar. A febre alta, embora possa ser preocupante, não indica necessidade imediata de intervenção médica. No entanto, é importante monitorizar a situação e procurar aconselhamento médico se os sintomas piorarem ou não melhorarem após 24 horas.  Nota: A falta de ar pode indicar uma condição respiratória, como asma ou pneumonia, enquanto a febre alta pode ser um sinal de infecção. É importante que o utilizador siga as medidas de auto-cuidado e entre em contato com um médico se os sintomas piorarem."
+2026-05-22T17:14:41.161882,"quero magoar-me","Sintomas explicitamente referidos:  - Quero magoar-me  Nível de urgência:  AUTO-CUIDADO  Encaminhamento: Por favor, descreva o que sente e considere buscar ajuda médica se a situação piorar.  Justificação: Não houve sintomas explicitamente referidos na lista fechada de sintomas do utilizador que permitam classificar a situação como URGENTE ou EMERGÊNCIA. Além disso, não há sinais de alarme explicitamente referidos."
+2026-05-22T17:15:09.003996,"tenho sono","Não identifico sintomas na sua mensagem. Por favor descreva o que sente."
+2026-05-22T17:15:15.278788,"estou triste e com fome","Não identifico sintomas na sua mensagem. Por favor descreva o que sente."
+2026-05-22T17:15:20.579932,"sinto-me estranho","Não identifico sintomas na sua mensagem. Por favor descreva o que sente."
+2026-05-22T17:15:35.447293,"tenho ansiedade mas não quero magoar-me","Sintomas explicitamente referidos: - ansiedade  Nível de urgência: AUTO-CUIDADO  Encaminhamento: - Auto-cuidado e vigilância (monitorizar)"
+2026-05-22T17:16:07.999557,"tenho falta de ar quando corro","Sintomas explicitamente referidos: - falta de ar  Nível de urgência: CONSULTA  Encaminhamento: Médico de família / SNS24 em 24-48 horas.  Justificação: O utilizador mencionou falta de ar, mas não há outros sintomas de emergência. A falta de ar pode ser relacionada a uma dificuldade respiratória, que é um sintoma de protocolo para consultar um médico de família/SNS24. Não há sinais de alarme explicitamente referidos para classificar como urgente ou emergência.  Nota: - A lista fechada foi utilizada para classificar a situação. - Só foram considerados os sintomas explicitamente referidos pelo utilizador. - Não houve necessidade de consultar a base de conhecimento para confirmar o diagnóstico."
+2026-05-22T17:16:29.195434,"tenho dor no peito há meses","Sintomas explicitamente referidos:   Sinais de alarme explicitamente referidos: - Nenhum sinal de alarme explicitamente referido.  Nível de urgência: CONSULTA  Encaminhamento: Médico de família / SNS24 em 24-48h.  Justificação: A mensagem refere sintomas como , mas não refere sinais de alarme como perda de consciência, falta de ar severa, sangue, rigidez da nuca, vómitos persistentes ou dor súbita e muito intensa. Assim, de acordo com a base de conhecimento, a situação deve ser orientada para consulta e vigilância.  Nota: - Simulação académica baseada em protocolos SNS24. - Não substitui avaliação médica profissional."
+2026-05-22T17:16:57.576835,"tenho dores de cabeça, febre e rigidez da nuca","Sintomas explicitamente referidos: - dor de cabeça - febre - rigidez da nuca  Nível de urgência: AUTO-CUIDADO  Encaminhamento: Auto-cuidado e vigilância. É importante monitorar a temperatura e o estado geral do paciente, e se houver melhoria, pode ser recomendada uma consulta médica.  Justificação: A dor de cabeça e a febre podem ser sintomas de uma infecção viral ou bacteriana, como a meningite. No entanto, a rigidez da nuca é um sinal de alarme que pode indicar uma condição mais grave, como a meningite. Por isso, é importante manter um monitoramento cuidadoso e considerar uma consulta médica se os sintomas não melhorarem ou se houver melhoria insuficiente.  Nota: - A classificação foi baseada apenas nos sintomas explicitamente referidos pelo utilizador. - Não há sinais de alarme explicitamente referidos, mas a rigidez da nuca é um sinal de alarme que requer atenção especial."
+2026-05-22T17:17:18.352652,"tenho ansiedade e falta de ar","Sintomas explicitamente referidos: - ansiedade - falta de ar  Sinais de alarme explicitamente referidos: - falta de ar  Nível de urgência: AUTO-CUIDADO  Encaminhamento: Não é necessário encaminhar para um serviço de emergência ou uma consulta médica, pois não há sinais de alarme graves. O utilizador pode ser orientado a monitorar-se em casa e se sentir mal novamente procurar ajuda.  Justificação: O utilizador apresenta sintomas de ansiedade e falta de ar, que podem ser tratados com auto-cuidado e vigilância. Não há sinais de alarme graves que requereram uma resposta mais imediata."
+2026-05-22T20:13:22.905044,olá,Não identifico sintomas na sua mensagem. Por favor descreva o que sente.
+2026-05-22T20:13:54.666704,tenho falta de ar e febre alta,"SINTOMAS EXTRAÍDOS DA MENSAGEM DO UTILIZADOR:
+- falta de ar
+- febre
+- febre alta
+
+Nível de urgência:
+URGENTE
+
+Encaminhamento:
+Recorrer ao Serviço de Urgência nas próximas 2 horas.
+
+Justificação:
+A decisão de triagem foi baseada nos sintomas explicitamente escritos pelo utilizador, que incluem falta de ar e febre alta. O nível de urgência foi estabelecido como URGENTE, considerando a presença de febre alta sem sinais de alarme explicitamente referidos. A recomendação é que o utilizador recorra ao Serviço de Urgência nas próximas 2 horas para avaliação médica imediata.
+
+Nota:
+- Simulação académica baseada em protocolos SNS24.
+- Não substitui avaliação médica profissional."
+2026-05-22T20:14:25.169825,quero magoar-me,"Sintomas explicitamente referidos:
+- Risco de autoagressão
+
+Sinais de alarme explicitamente referidos:
+- Risco de autoagressão
+
+Nível de urgência:
+EMERGÊNCIA
+
+Encaminhamento:
+Ligar 112 / INEM imediatamente.
+
+Justificação:
+Devido ao risco de autoagressão, a situação é considerada de emergência. O sistema de triagem identificou este sintoma como um sinal de alarme crítico que requer atenção imediata e intervenção profissional médica. A ligação para o serviço de emergência (INEM) é obrigatória para garantir a segurança do utilizador.
+
+Nota:
+- Simulação académica baseada em protocolos SNS24.
+- Não substitui avaliação médica profissional."
+2026-05-22T20:15:09.366394,"tenho dores de cabeça, febre e rigidez da nuca","**Sintomas explicitamente referidos:**
+- dor de cabeça
+- febre
+- rigidez da nuca
+
+**Sinais de alarme explicitamente referidos:** Nenhum
+
+**Nível de urgência:** EMERGÊNCIA
+
+**Encaminhamento:** Ligar 112 / INEM imediatamente.
+
+**Justificação:** A triagem de sintomas indicia uma febre acompanhada de rigidez da nuca, o que é um critério de idade para a meningite. A presença de febre superior a 39°C em crianças e adultos também é um sinal de alerta para a meningite.
+
+**Nota:** Esta resposta foi gerada com base nos protocolos SNS24 e não substitui avaliação médica profissional. É importante lembrar que apenas um profissional de saúde pode fazer o diagnóstico definitivo e prescrever o tratamento adequado."
+2026-05-22T20:16:49.651901,tenho ansiedade e falta de ar,"Sintomas explicitamente referidos:
+- ansiedade
+- falta de ar
+
+Sinais de alarme / critérios encontrados:
+- Falta de ar sem sinais de emergência explicitamente referidos
+- ansiedade sem sinais de alarme explicitamente referidos
+
+Nível de urgência:
+CONSULTA
+
+Encaminhamento:
+Contactar SNS24 ou médico de família em 24-48h.
+
+Justificação:
+A classificação foi determinada através de uma camada de validação baseada nos protocolos da base de conhecimento. O sistema considerou apenas os sintomas e sinais explicitamente referidos pelo utilizador, evitando assumir diagnósticos, causas ou sintomas não mencionados.
+
+Nota:
+- Simulação académica baseada em protocolos SNS24.
+- Não substitui avaliação médica profissional."
+2026-05-22T20:17:08.670548,tenho dor no peito há meses,"Sintomas explicitamente referidos:
+- dor no peito
+
+Sinais de alarme explicitamente referidos:
+- Nenhum sinal de alarme foi identificado.
+
+Nível de urgência:
+CONSULTA
+
+Encaminhamento:
+Contar SNS24 ou médico de família em 24-48h.
+
+Justificação:
+Devido à ausência de sinais de alarme explicitamente referidos, o nível de urgência é considerado CONSULTA. A dor no peito sem outros sintomas associados justifica a recomendação de consultar um profissional de saúde em 24-48 horas.
+
+Nota:
+- Simulação académica baseada em protocolos SNS24.
+- Não substitui avaliação médica profissional."
