@@ -102,5 +102,12 @@ profissional**. Em caso de emergência real, ligar 112.
 
 ## Autores
 
-João Duarte · Mª Eduarda Ferreira · Rafael Ferreira · Simão Costa
+João Duarte
+
+[Mª Eduarda Ferreira](https://github.com/Eduarda-Ferreiraa)
+
+Rafael Ferreira
+
+Simão Costa
+
 Licenciatura em Ciência de Dados, Escola de Ciências, Universidade do Minho
