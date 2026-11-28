@@ -106,7 +106,7 @@ João Duarte
 
 [Mª Eduarda Ferreira](https://github.com/Eduarda-Ferreiraa)
 
-Rafael Ferreira
+[Rafael Ferreira](https://github.com/RafaMFerreira)
 
 Simão Costa
 
